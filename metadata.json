@@ -1,0 +1,7 @@
+{
+  "name": "Neon Gemini Live",
+  "description": "A futuristic, voice-first conversational AI interface powered by Gemini Live API with real-time audio streaming and visualization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
